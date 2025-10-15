@@ -6,9 +6,9 @@ Welcome to my GitHub profile! I’m passionate about building impactful solution
 
 ## 🚀 About Me
 
-- 💼 **Profession**: [Your Profession/Title]
+- 💼 **Profession**: [Senior Dental Surgeon]
 - 🛠️ **Top Skills**: [Your Skills]
-- 🌍 **Location**: [Your Location]
+- 🌍 **Location**: [Region #6]
 - 💡 **Interests**: [Your Interests]
 
 ---
